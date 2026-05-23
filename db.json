@@ -1,0 +1,94 @@
+{
+  "urunler": [
+    {
+      "id": "1",
+      "ad": "Kablosuz Kulaklık",
+      "kategori": "Elektronik",
+      "fiyat": 1299,
+      "stok": 15,
+      "aciklama": "Aktif gürültü engelleme özelliği olan kablosuz bluetooth kulaklık. 30 saate kadar pil ömrü.",
+      "resim": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+    },
+    {
+      "id": "2",
+      "ad": "Akıllı Saat",
+      "kategori": "Elektronik",
+      "fiyat": 2499,
+      "stok": 8,
+      "aciklama": "Nabız ölçer, adım sayar, bildirim alır. Suya dayanıklı tasarım.",
+      "resim": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+    },
+    {
+      "id": "3",
+      "ad": "Deri Cüzdan",
+      "kategori": "Aksesuar",
+      "fiyat": 349,
+      "stok": 30,
+      "aciklama": "Hakiki deri, kart bölmeli, ince tasarım erkek cüzdanı.",
+      "resim": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500"
+    },
+    {
+      "id": "4",
+      "ad": "Spor Ayakkabı",
+      "kategori": "Giyim",
+      "fiyat": 1799,
+      "stok": 0,
+      "aciklama": "Hafif yapısı ve esnek tabanıyla günlük kullanım için ideal spor ayakkabı.",
+      "resim": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+    },
+    {
+      "id": "5",
+      "ad": "Kahve Makinesi",
+      "kategori": "Ev Aletleri",
+      "fiyat": 3299,
+      "stok": 5,
+      "aciklama": "Espresso ve süt köpürtme özelliği olan otomatik kahve makinesi.",
+      "resim": "https://images.unsplash.com/photo-1572119865084-43c285814d63?w=500"
+    },
+    {
+      "id": "6",
+      "ad": "Sırt Çantası",
+      "kategori": "Aksesuar",
+      "fiyat": 599,
+      "stok": 22,
+      "aciklama": "Laptop bölmeli, su geçirmez sırt çantası. Şehir ve okul için uygun.",
+      "resim": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+    },
+    {
+      "id": "7",
+      "ad": "Bluetooth Hoparlör",
+      "kategori": "Elektronik",
+      "fiyat": 899,
+      "stok": 12,
+      "aciklama": "Taşınabilir, suya dayanıklı bluetooth hoparlör. 12 saat pil ömrü.",
+      "resim": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500"
+    },
+    {
+      "id": "8",
+      "ad": "Güneş Gözlüğü",
+      "kategori": "Aksesuar",
+      "fiyat": 459,
+      "stok": 18,
+      "aciklama": "UV korumalı, polarize camlı modern tasarım güneş gözlüğü.",
+      "resim": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500"
+    },
+    {
+      "id": "9",
+      "ad": "Ütü",
+      "kategori": "Ev Aletleri",
+      "fiyat": 749,
+      "stok": 10,
+      "aciklama": "Buharlı, seramik tabanlı, 2400W güçlü ütü.",
+      "resim": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=500"
+    },
+    {
+      "id": "10",
+      "ad": "Tişört",
+      "kategori": "Giyim",
+      "fiyat": 199,
+      "stok": 45,
+      "aciklama": "%100 pamuk, oversize kesim, basic tişört.",
+      "resim": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+    }
+  ]
+}
